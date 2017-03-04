@@ -4,18 +4,20 @@
 * Progressive Web App, ähnlich App-Store verschiedene Applikationen nachladen
 * Suche der Inhalte und Applikationen
 * ständig erweiterbar
-* kein FB-Ersatz, aber Multi-Platform => Angular (ng2 Workflow)
+* ist Sozihelfer: kein FB-Ersatz, aber Multi-Platform => Angular (ng2 Workflow)
 * auf Know-How der Genossen zurückgreifen nicht nur Agenturen
 * Konzept Agile Parteiarbeit
 
 # Allgemein
 * oAuth
 * Search (zwischen Tools, Infos etc.)
+  * Suche nach Wording/Argumente/Materialien zu einem Thema
 
 # Kommunikation 
 * Chat
 * 360° Feedback
-* Live-Sitzungen
+* Live-Sitzungen, Videokonferenzen
+* Blogging- Aggregator des Parteilebens, Onlinezeitung
 
 #Infos
 * Info-Stream (verschiedene Kanäle)
@@ -32,14 +34,29 @@
 * Crowdfunding
 * Online-Referentendienst => Pool
 * Entscheidungs-Tools (z.B. Doodle)
+* Redaktionstool mit Anbindung an Websozis und co.
+* Kreativekke
+* Auftragstool, Genosse xy übernimmt (ZEitspenden)
+  * ähnlich Helfer-Tool (Flüchtlinge)
+* Online-Schule
+	* Seminre
+	* Webinare
+	* Wissen & Teilen (von und für SPD Mitglieder)
 
 
-# Wahlkampf
+# Wahlkampf/Campaigning
 * Personal Wahlkampf-Planner
 * Materialsteck-Tool (Verteilgebiete)
 * Plakat-Tool
 * Upload von Design-Vorlagen durch Gliederungen
   * gegenseitige Hilfe
+* per GEO aktuelle Themen im Kiez (fremde Wahlkampfhelfer)
+* Propaganda-Tool (Livestream, Fotos)
+* Campaigning-Tool wie Obama (Contacts sammeln)
+* Transparenz-Tool
+* Review-Tool
+* Tracking-Tool (Wahlversprechen, Umsetzungsstand)
+* Gläserne Gliederung
 
 # Socialize/Connecting
 * Blind-Dinner mit Genossen
@@ -49,9 +66,8 @@
   * Flüchtlinge, DGB, R2G
 * Zalando Gilden
 	* DEV, UX, Designer => untereinander vernetzen
+* CRM: Inis-Sammeln => Networking
 
 # Sonstiges
-* Online-Schule
-	* Seminre
-	* Webinare
-	* Wissen & Teilen (von und für SPD Mitglieder)
+* Living Styleguide
+* SPD Accelerator (ähnlich DB Mindbox)
