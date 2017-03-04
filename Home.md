@@ -21,8 +21,8 @@
 * Notifications “SPD Eilmeldung”
 
 #Infos
-* Info-Stream (verschiedene Kanäle)
-  * aktuelle Themen: allris, LPD, SPD-Eilmeldungen, DPA
+* Info/Update-Stream (verschiedene Kanäle) aufs Handy
+  * aktuelle Themen: allris, LPD, SPD-Eilmeldungen, DPA, FB, Websozis
 
 #Orga
 * Onlinespeicher /Dokumentenverwaltung
@@ -48,6 +48,7 @@
 * Verteilhelfer
 * Statut
 * FAQ wiki
+* Anbindung an ePost-SChnittstelle (offliner)
 
 
 
