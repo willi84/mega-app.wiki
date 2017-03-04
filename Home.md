@@ -5,7 +5,7 @@
 * Suche der Inhalte und Applikationen
 * ständig erweiterbar
 * ist Sozihelfer: kein FB-Ersatz, aber Multi-Platform => Angular (ng2 Workflow)
-* auf Know-How der Genossen zurückgreifen nicht nur Agenturen
+* auf Know-How der Genossen zurückgreifen nicht nur Agenturen (Developer Community)
 * Konzept Agile Parteiarbeit: https://github.com/willi84/mega-app/wiki/Agile-Parteiarbeit
 
 # Allgemein
