@@ -43,12 +43,15 @@
 	* Seminre
 	* Webinare
 	* Wissen & Teilen (von und für SPD Mitglieder)
+* Sitzungstool
+
+* Verteilhelfer
 
 
 # Wahlkampf/Campaigning
 * Personal Wahlkampf-Planner
 * Materialsteck-Tool (Verteilgebiete)
-* Plakat-Tool
+* Plakat-Tool (OpenStreetmap markieren)
 * Upload von Design-Vorlagen durch Gliederungen
   * gegenseitige Hilfe
 * per GEO aktuelle Themen im Kiez (fremde Wahlkampfhelfer)
@@ -72,3 +75,8 @@
 # Sonstiges
 * Living Styleguide
 * SPD Accelerator (ähnlich DB Mindbox)
+
+# Software
+* Mattermost
+* OpenStreetMap
+* Angular
