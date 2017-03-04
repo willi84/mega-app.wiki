@@ -18,10 +18,11 @@
 * 360° Feedback
 * Live-Sitzungen, Videokonferenzen
 * Blogging- Aggregator des Parteilebens, Onlinezeitung
+* Notifications “SPD Eilmeldung”
 
 #Infos
 * Info-Stream (verschiedene Kanäle)
-  * aktuelle Themen: allris, LPD
+  * aktuelle Themen: allris, LPD, SPD-Eilmeldungen, DPA
 
 #Orga
 * Onlinespeicher /Dokumentenverwaltung
@@ -45,6 +46,9 @@
 	* Wissen & Teilen (von und für SPD Mitglieder)
 * Sitzungstool: https://github.com/willi84/mega-app/wiki/Sitzungstool
 * Verteilhelfer
+* Statut
+* FAQ wiki
+
 
 
 # Wahlkampf/Campaigning
@@ -60,6 +64,7 @@
 * Review-Tool
 * Tracking-Tool (Wahlversprechen, Umsetzungsstand)
 * Gläserne Gliederung
+* Kandidaten-Details
 
 # Socialize/Connecting
 * Blind-Dinner mit Genossen
