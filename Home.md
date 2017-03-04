@@ -36,6 +36,7 @@
 * Entscheidungs-Tools (z.B. Doodle)
 * Redaktionstool mit Anbindung an Websozis und co.
 * Kreativekke
+* Beschlusswiki
 * Auftragstool, Genosse xy übernimmt (ZEitspenden)
   * ähnlich Helfer-Tool (Flüchtlinge)
 * Online-Schule
