@@ -1,6 +1,4 @@
-Welcome to the mega-app wiki!
 
-# Allgemein
 * Mega-App, spd-werkstatt.de, genossencouch.de
 * OpenSource
 * Progressive Web App, ähnlich App-Store verschiedene Applikationen nachladen
@@ -9,9 +7,35 @@ Welcome to the mega-app wiki!
 * kein FB-Ersatz, aber Multi-Platform
 * auf Know-How der Genossen zurückgreifen nicht nur Agenturen
 * Konzept Agile Parteiarbeit
+* ng2 Workflow
+
+# Allgemein
+* oAuth
+* Search (zwischen Tools, Infos etc.)
+
+# Kommunikation 
+* Chat
+
+#Infos
+* Info-Stream (verschiedene Kanäle)
+  * aktuelle Themen: allris, LPD
+
+#Orga
+* Onlinespeicher /Dokumentenverwaltung
+* Erinnerungstool
+* Daily Todos
+* Terminprovider
+* Intra (dokuwiki)
+* Protokoll-Tool
+* Veranstaltungen (Einladungsmanagement
+
 
 # Wahlkampf
 * Personal Wahlkampf-Planner
+* Materialsteck-Tool (Verteilgebiete)
+* Plakat-Tool
+* Upload von Design-Vorlagen durch Gliederungen
+  * gegenseitige Hilfe
 
 # Socialize/Connecting
 * Blind-Dinner mit Genossen
