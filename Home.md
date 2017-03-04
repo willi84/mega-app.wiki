@@ -4,10 +4,9 @@
 * Progressive Web App, ähnlich App-Store verschiedene Applikationen nachladen
 * Suche der Inhalte und Applikationen
 * ständig erweiterbar
-* kein FB-Ersatz, aber Multi-Platform
+* kein FB-Ersatz, aber Multi-Platform => Angular (ng2 Workflow)
 * auf Know-How der Genossen zurückgreifen nicht nur Agenturen
 * Konzept Agile Parteiarbeit
-* ng2 Workflow
 
 # Allgemein
 * oAuth
@@ -15,6 +14,8 @@
 
 # Kommunikation 
 * Chat
+* 360° Feedback
+* Live-Sitzungen
 
 #Infos
 * Info-Stream (verschiedene Kanäle)
@@ -27,7 +28,10 @@
 * Terminprovider
 * Intra (dokuwiki)
 * Protokoll-Tool
-* Veranstaltungen (Einladungsmanagement
+* Veranstaltungen (Einladungsmanagement)
+* Crowdfunding
+* Online-Referentendienst => Pool
+* Entscheidungs-Tools (z.B. Doodle)
 
 
 # Wahlkampf
@@ -45,3 +49,9 @@
   * Flüchtlinge, DGB, R2G
 * Zalando Gilden
 	* DEV, UX, Designer => untereinander vernetzen
+
+# Sonstiges
+* Online-Schule
+	* Seminre
+	* Webinare
+	* Wissen & Teilen (von und für SPD Mitglieder)
