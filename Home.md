@@ -93,6 +93,8 @@
 * OpenStreetMap
 * Angular
 * Desktop-App: https://github.com/willi84/ngeurope-2016-workshop
+* GraphQL
+
 
 # weitere Ideen
 * http://wiki.willemelis.de/projekte:apps:spd:spd-wiki.de
