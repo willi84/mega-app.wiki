@@ -43,8 +43,7 @@
 	* Seminre
 	* Webinare
 	* Wissen & Teilen (von und für SPD Mitglieder)
-* Sitzungstool
-
+* Sitzungstool: https://github.com/willi84/mega-app/wiki/Sitzungstool
 * Verteilhelfer
 
 
