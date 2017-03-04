@@ -20,6 +20,7 @@
 * Live-Sitzungen, Videokonferenzen
 * Blogging- Aggregator des Parteilebens, Onlinezeitung
 * Notifications “SPD Eilmeldung”
+* Postkarten, Telegram, SMS-SErvice-Verteiler für Offliner (http://initiatived21.de/app/uploads/2017/01/studie-d21-digital-index-2016.pdf)
 
 #Infos
 * Info/Update-Stream (verschiedene Kanäle) aufs Handy
@@ -50,6 +51,8 @@
 * Statut
 * FAQ wiki
 * Anbindung an ePost-SChnittstelle (offliner)
+* Todolisten
+* Mitgliederinfo gestalten
 
 
 
@@ -60,7 +63,7 @@
 * Upload von Design-Vorlagen durch Gliederungen
   * gegenseitige Hilfe
 * per GEO aktuelle Themen im Kiez (fremde Wahlkampfhelfer)
-* Propaganda-Tool (Livestream, Fotos)
+* Propaganda-Tool (Livestream, Fotos, Podcast)
 * Campaigning-Tool wie Obama (Contacts sammeln)
 * Transparenz-Tool
 * Review-Tool
@@ -81,8 +84,10 @@
 # Sonstiges
 * Living Styleguide
 * SPD Accelerator (ähnlich DB Mindbox)
+* ggf. conf.tools eindenken
 
 # Software
 * Mattermost
 * OpenStreetMap
 * Angular
+* Desktop-App: https://github.com/willi84/ngeurope-2016-workshop
