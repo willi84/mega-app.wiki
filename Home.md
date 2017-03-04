@@ -82,6 +82,7 @@
 * Zalando Gilden
 	* DEV, UX, Designer => untereinander vernetzen
 * CRM: Inis-Sammeln => Networking
+* Mood App
 
 # Sonstiges
 * Living Styleguide
