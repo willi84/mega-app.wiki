@@ -12,6 +12,7 @@
 * oAuth
 * Search (zwischen Tools, Infos etc.)
   * Suche nach Wording/Argumente/Materialien zu einem Thema
+  * Startseite: was möchtest du machen (Suchmaske)
 
 # Kommunikation 
 * Chat
@@ -32,7 +33,7 @@
 * Intra (dokuwiki)
 * Protokoll-Tool
 * Veranstaltungen (Einladungsmanagement)
-* Crowdfunding
+* Crowdfunding für kleine SPD-Projekte (durch Mitglieder)
 * Online-Referentendienst => Pool
 * Entscheidungs-Tools (z.B. Doodle)
 * Redaktionstool mit Anbindung an Websozis und co.
