@@ -38,7 +38,7 @@
 * Entscheidungs-Tools (z.B. Doodle)
 * Redaktionstool mit Anbindung an Websozis und co.
 * Kreativekke
-* Beschlusswiki: https://github.com/willi84/mega-app/wiki/Beschluss-Wiki
+* Beschluss/Antragstool: https://github.com/willi84/mega-app/wiki/Beschluss-Wiki
 * Auftragstool, Genosse xy übernimmt (ZEitspenden)
   * ähnlich Helfer-Tool (Flüchtlinge)
 * Online-Schule
