@@ -21,6 +21,8 @@
 * Blogging- Aggregator des Parteilebens, Onlinezeitung
 * Notifications “SPD Eilmeldung”
 * Postkarten, Telegram, SMS-SErvice-Verteiler für Offliner (http://initiatived21.de/app/uploads/2017/01/studie-d21-digital-index-2016.pdf)
+* Wordpress-Multitheme ähnliuch Websozis für alle LVS
+
 
 #Infos
 * Info/Update-Stream (verschiedene Kanäle) aufs Handy
